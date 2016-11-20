@@ -1,48 +1,48 @@
-Loosely based upon the instructions found [here](http://asysadmin.tumblr.com/post/32941224574/running-nginx-on-windows-as-a-service).  I crafted the following and it provided me with a fully working sinopia service installation:
+Loosely based upon the instructions found [here](http://asysadmin.tumblr.com/post/32941224574/running-nginx-on-windows-as-a-service).  I crafted the following and it provided me with a fully working verdaccio service installation:
 
-1. Create a directory for sinopia 
-    * `mkdir c:\sinopia`
-    * `cd c:\sinopia`
-2. Install sinopia locally (I ran into npm issues with global installs)
-    * `npm install sinopia`
-3. Create your config.yaml file in this location (`c:\sinopia\config.yaml`)
+1. Create a directory for verdaccio 
+    * `mkdir c:\verdaccio`
+    * `cd c:\verdaccio`
+2. Install verdaccio locally (I ran into npm issues with global installs)
+    * `npm install verdaccio`
+3. Create your config.yaml file in this location (`c:\verdaccio\config.yaml`)
 4. Windows Service Setup
     * ## Using NSSM:
         _ALTERNATIVE METHOD_:  (WinSW package was missing when I tried to download it)
         * Download [NSSM](https://www.nssm.cc/download/) and extract
         * Open an administrative command
         * Browse to the nssm extract location
-        * Run `nssm install sinopia`
+        * Run `nssm install verdaccio`
           At a minimum you must fill in the _Application_ tab Path, Startup directory and Arguments fields.
-          Assuming an install with node in the system path and a location of c:\sinopia the below values will work:
+          Assuming an install with node in the system path and a location of c:\verdaccio the below values will work:
             * Path: `node`
-            * Startup directory: `c:\sinopia`
-            * Arguments: `c:\sinopia\node_modules\sinopia\lib\cli.js -c c:\sinopia\config.yaml`
+            * Startup directory: `c:\verdaccio`
+            * Arguments: `c:\verdaccio\node_modules\verdaccio\lib\cli.js -c c:\verdaccio\config.yaml`
 
           You can adjust other service settings under other tabs as desired.
           When you are done, click _Install service_ button
-        * Start the service `sc start sinopia`
+        * Start the service `sc start verdaccio`
 
     * ## Using WinSW
         * As of 2015-10-27, WinSW is no longer available at the below location.  Please follow the Using NSSM instructions above.
         * Download [WinSW](http://download.java.net/maven/2/com/sun/winsw/winsw/)
-            * Place the executable (e.g. `winsw-1.9-bin.exe`) into this folder (`c:\sinopia`) and rename it to `sinopia-winsw.exe`
-        * Create a configuration file in `c:\sinopia`, named `sinopia-winsw.xml` with the following configuration
+            * Place the executable (e.g. `winsw-1.9-bin.exe`) into this folder (`c:\verdaccio`) and rename it to `verdaccio-winsw.exe`
+        * Create a configuration file in `c:\verdaccio`, named `verdaccio-winsw.xml` with the following configuration
 `xml
 <service>
-  <id>sinopia</id>
-  <name>sinopia</name>
-  <description>sinopia</description>
+  <id>verdaccio</id>
+  <name>verdaccio</name>
+  <description>verdaccio</description>
   <executable>node</executable>
-  <arguments>c:\sinopia\node_modules\sinopia\lib\cli.js -c c:\sinopia\config.yaml</arguments>
+  <arguments>c:\verdaccio\node_modules\verdaccio\lib\cli.js -c c:\verdaccio\config.yaml</arguments>
   <logmode>roll</logmode>
-  <workingdirectory>c:\sinopia\</workingdirectory>
+  <workingdirectory>c:\verdaccio\</workingdirectory>
 </service>
 `
 
         * Install your service
-            * `cd c:\sinopia`
-            * `sinopia-winsw.exe install`
+            * `cd c:\verdaccio`
+            * `verdaccio-winsw.exe install`
         * Start your service
-            * `sinopia-winsw.exe start`
-Some of the above config is more verbose than I had expected, it appears as though 'workingdirectory' is ignored, but other than that, this works for me and allows my sinopia instance to persist between restarts of the server, and also restart itself should there be any crashes of the sinopia process.
+            * `verdaccio-winsw.exe start`
+Some of the above config is more verbose than I had expected, it appears as though 'workingdirectory' is ignored, but other than that, this works for me and allows my verdaccio instance to persist between restarts of the server, and also restart itself should there be any crashes of the verdaccio process.
