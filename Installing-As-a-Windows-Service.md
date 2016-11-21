@@ -25,7 +25,7 @@ Loosely based upon the instructions found [here](http://asysadmin.tumblr.com/pos
 
     * ## Using WinSW
         * As of 2015-10-27, WinSW is no longer available at the below location.  Please follow the Using NSSM instructions above.
-        * Download [WinSW](http://download.java.net/maven/2/com/sun/winsw/winsw/)
+        * Download [WinSW](http://repo.jenkins-ci.org/releases/com/sun/winsw/winsw/)
             * Place the executable (e.g. `winsw-1.9-bin.exe`) into this folder (`c:\verdaccio`) and rename it to `verdaccio-winsw.exe`
         * Create a configuration file in `c:\verdaccio`, named `verdaccio-winsw.xml` with the following configuration
 `xml
