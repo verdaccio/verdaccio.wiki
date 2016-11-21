@@ -33,7 +33,7 @@ A default configuration file will be created `c:\verdaccio\verdaccio\config.yaml
 >       "description": "Hosts verdaccio in iisnode",
 >       "main": "start.js",
 >       "dependencies": {
->         "verdaccio": "^1.3.1"
+>         "verdaccio": "^2.1.0"
 >       }
 >     }
 
