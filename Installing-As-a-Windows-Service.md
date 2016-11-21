@@ -64,7 +64,7 @@ npm install
 * Make sure you have an inbound rule accepting TCP traffic to the port in Windows Firewall
 * Thats it! Now you can navigate to the host and port that you specified
 
-For me I wanted the to be the default site on the box so i 
+I wanted the Verdaccio site to be the default site in ISS so I do the following: 
 
 * Set the .npmrc file in c:\users\{yourname}\ has the registry set to "registry=http://localhost/"
 * I stopped the "Default Web Site" and only start the site "verdaccio" site in IIS 
