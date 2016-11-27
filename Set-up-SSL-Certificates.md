@@ -12,7 +12,7 @@ Once you update the listen and try to run verdaccio again will ask for certifica
 ````
 $ openssl genrsa -out ~/.config/verdaccio/sinopia-key.pem 2048
  $ openssl req -new -sha256 -key ~/.config/verdaccio/sinopia-key.pem -out ~/.config/verdaccio/sinopia-csr.pem
- $ openssl x509 -req -in~.config/verdaccio/sinopia-csr.pem -signkey ~/.config/verdaccio/sinopia-key.pem -out ~/.config/verdaccio/sinopia-cert.pem
+ $ openssl x509 -req -in ~/.config/verdaccio/sinopia-csr.pem -signkey ~/.config/verdaccio/sinopia-key.pem -out ~/.config/verdaccio/sinopia-cert.pem
 ````
 
 3. Edit your config file `~/.config/verdaccio/config.yalm` an add the following section
