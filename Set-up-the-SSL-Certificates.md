@@ -15,7 +15,7 @@ $ openssl req -new -sha256 -key ~/.config/verdaccio/sinopia-key.pem -out ~/.conf
 $ openssl x509 -req -in ~/.config/verdaccio/sinopia-csr.pem -signkey ~/.config/verdaccio/sinopia-key.pem -out ~/.config/verdaccio/sinopia-cert.pem
 ````
 
-3. Edit your config file `~/.config/verdaccio/config.yalm` an add the following section
+* Edit your config file `~/.config/verdaccio/config.yalm` an add the following section
 
 ````
 https:
