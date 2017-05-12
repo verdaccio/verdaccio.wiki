@@ -10,9 +10,9 @@ Once you update the listen and try to run verdaccio again will ask for certifica
 * Generate your certificates
 
 ````
-$ openssl genrsa -out ~/.config/verdaccio/sinopia-key.pem 2048
-$ openssl req -new -sha256 -key ~/.config/verdaccio/sinopia-key.pem -out ~/.config/verdaccio/sinopia-csr.pem
-$ openssl x509 -req -in ~/.config/verdaccio/sinopia-csr.pem -signkey ~/.config/verdaccio/sinopia-key.pem -out ~/.config/verdaccio/sinopia-cert.pem
+ $ openssl genrsa -out ~/.config/verdaccio/verdaccio-key.pem 2048
+ $ openssl req -new -sha256 -key ~/.config/verdaccio/verdaccio-key.pem -out ~/.config/verdaccio/verdaccio-csr.pem
+ $ openssl x509 -req -in ~/.config/verdaccio/verdaccio-csr.pem -signkey ~/.config/verdaccio/verdaccio-key.pem -out ~/.config/verdaccio/verdaccio-cert.pem
 ````
 
 * Edit your config file `~/.config/verdaccio/config.yalm` an add the following section
@@ -21,6 +21,7 @@ $ openssl x509 -req -in ~/.config/verdaccio/sinopia-csr.pem -signkey ~/.config/v
 https:
   key: ~/.config/verdaccio/server.key
   cert: ~/.config/verdaccio/server.crt
+  ca: ~/.config/verdaccio/server.ca
 ````
 * Run verdaccio
 * Open the browser and load `https://your.domain.com/`
