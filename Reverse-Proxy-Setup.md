@@ -7,14 +7,10 @@ Apache and mod_proxy should not decode/encode slashes and leave them as they are
       ProxyPassReverse /npm http://127.0.0.1:4873
     </VirtualHost>
 # Nginx
-(by https://github.com/rlidwka/sinopia/issues/380)
-
     server {
       listen 80 default_server;
-      location /sinopia/ {
-        if ($request_uri ~* "^/sinopia(.*)$") {
-          proxy_pass              http://127.0.0.1:4873$1;
-        }
+      location / {
         proxy_pass              http://127.0.0.1:4873/;
+        proxy_set_header        Host $host;
       }
     }
