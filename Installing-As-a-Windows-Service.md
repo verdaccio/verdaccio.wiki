@@ -10,8 +10,8 @@ Loosely based upon the instructions found [here](http://asysadmin.tumblr.com/pos
     * ## Using NSSM:
         _ALTERNATIVE METHOD_:  (WinSW package was missing when I tried to download it)
         * Download [NSSM](https://www.nssm.cc/download/) and extract
+        * Add the path that contains nssm.exe to the PATH
         * Open an administrative command
-        * Browse to the nssm extract location
         * Run `nssm install verdaccio`
           At a minimum you must fill in the _Application_ tab Path, Startup directory and Arguments fields.
           Assuming an install with node in the system path and a location of c:\verdaccio the below values will work:
