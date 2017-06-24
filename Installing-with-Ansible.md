@@ -1,2 +1,3 @@
-* Ansible role for Gentoo users: [jirutka/ansible-role-sinopia](https://github.com/jirutka/ansible-role-sinopia).
-* Ansible role for Ubuntu users: [jagregory/sinopia-ansible](https://github.com/jagregory/sinopia-ansible).
+# Welcome to the verdaccio wiki!
+
+This section [was moved here](https://github.com/verdaccio/verdaccio/tree/add_wiki/wiki)
