@@ -8,7 +8,7 @@ This section [was moved here](https://github.com/verdaccio/verdaccio/tree/master
 
 The **master branch** host the current stable version, but is in maintenance mode, all new feature only will be accepted on version 3.x or higher.
 
-# 3.x
+# Master (>3.x)
 
 Is the current development branch. [Release 3.x](https://github.com/verdaccio/verdaccio/pull/376)
 
