@@ -1,6 +1,6 @@
 <p align="center"><img src="https://github.com/verdaccio/verdaccio/raw/master/assets/bitmap/verdaccio%402x.png"></p>
 
-This section [was moved here](https://github.com/verdaccio/verdaccio/tree/master/wiki) and soon would be moved to [verdaccio website](http://www.verdaccio.org/)
+This section [was moved here](https://github.com/verdaccio/verdaccio/tree/master/docs) and soon would be moved to [verdaccio website](http://www.verdaccio.org/)
 
 # Roadmap
 
