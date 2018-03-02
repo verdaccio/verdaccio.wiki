@@ -14,8 +14,8 @@ Is the current development branch. [Release 3.x](https://github.com/verdaccio/ve
 
 ## 3.x Features 
 
-- [ ] Improve plugin system [#169](https://github.com/verdaccio/verdaccio/pull/169) @juanpicado
-- [ ] Verdaccio is cluster ready [#103](https://github.com/verdaccio/verdaccio/pull/103) @juanpicado 
+- [X] Improve plugin system [#169](https://github.com/verdaccio/verdaccio/pull/169) @juanpicado
+- [X] Verdaccio is cluster ready [#103](https://github.com/verdaccio/verdaccio/pull/103) @juanpicado 
 
 ## Future New Features
 
