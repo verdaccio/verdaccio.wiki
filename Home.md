@@ -26,7 +26,7 @@
 
 ## Roadmap
 
-## Master (>3.x)
+### Master (>3.x)
 
 Is the current development branch. [Release 3.x](https://github.com/verdaccio/verdaccio/pull/376)
 
