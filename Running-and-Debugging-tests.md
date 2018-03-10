@@ -76,7 +76,7 @@ We use [Google Puppeteer](https://github.com/GoogleChrome/puppeteer) to test whe
 yarn test:e2e
 ```
 
-# Debugging Test
+# Debugging Tests
 
 For debugging test you might have to do something different based on what exactly you need to test. 
 
