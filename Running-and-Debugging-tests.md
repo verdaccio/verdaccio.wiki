@@ -96,7 +96,7 @@ If you want to debug any endpoint information you might enable the `express` [de
   express:application set "trust proxy fn" to [Function: trustNone] +0ms
   express:application booting in test mode +0ms
   express:application set "view" to [Function: View] +0ms
-  express:application set "views" to '/Users/jpicado/projects/verdaccio.master.git/views' +1ms
+  express:application set "views" to '/Users/user/projects/verdaccio.git/views' +1ms
   express:application set "jsonp callback name" to 'callback' +0ms
   express:application set "env" to 'test' +0ms
   express:router use '/' query +0ms
