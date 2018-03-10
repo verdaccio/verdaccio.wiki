@@ -62,7 +62,7 @@ build:webui | create the static assets for the UI with `webpack`
 build:docker | create a local docker image with `verdaccio`
 build:rpi | create a local docker for raspberry pi image with `verdaccio` **(experimental with no support)**
 
-### Branch (2.x) Maintenance Mode
+# Branch (2.x) Maintenance Mode
 
 On branch `2.x` the unique part we have to build is the UI which is based on React.js, webpack and CSS Modules.
 
