@@ -7,7 +7,7 @@
 * [Twitter](https://github.com/verdaccio/verdaccio/wiki)
 * [Docker](https://hub.docker.com/u/verdaccio/)
 * [NPM Package](https://www.npmjs.com/package/verdaccio)
-* [Translate Verdaccio](crowdin.com/project/verdaccio)
+* [Translate Verdaccio on Crowdin](crowdin.com/project/verdaccio)
 
 ### Articles about Verdaccio
 
