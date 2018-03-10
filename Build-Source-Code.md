@@ -1,33 +1,34 @@
+## Compile project
+
+```js
+yarn code:build
+```
+It will generate a transpiled output on `./build/`, this step is needed it whether you want to run using `./bin/verdaccio`
+
+## Run project
+```js
+yarn dev:start
+```
+It will execute the application using `babel-node` without the need to transpile the project.
+
+## Buid UI
+```js
+yarn build:webui
+```
+It will run webpack to build the UI, this step is required if you want to run the application, this generate an output on `./static` that is need it to exist to start the app.
+
+## Run UI as hot reload mode
+
+```js
+yarn dev:webui
+```
+It will run `webpack-dev-server` on port `4872` with *React + Hot Reload` enabled. It will require run `verdaccio` on port `4873` either with running `yarn dev:start` or `./bin/verdaccio/`.
+
+
 ## Scripts
 
-We have a list of scripts that you will use for diferent kind of tasks, in the following section
-we describe all posible task based on branches.
-
-### Branch (2.x)
-
-On branch `2.x` the unique part we have to build is the UI which is based on React.js, webpack and CSS Modules.
-
-#### Scripts
-
-script | Description
---- | --- |
-release | this script is used to generate changelog and raise up the version according the commits messages
-prepublish | it ensures before publish the new ui is being generated
-test | run all the test
-pre:ci | specific task for CI, build the UI required for test
-test:ci | run test generating coverage
-test:only | run only test
-test:coverage | run `nyc` as a wrapper to generate coverage with mocha test
-coverage:html | run `nyc` to generate coverage reports
-coverage:publish | publish on `codecov` the coverage (don't use it)
-lint | run the linting for javascript code.
-lint:css | run the linter for `css`
-dev:webui | run a `webpack` server with hot reloading enabled `http://localhost:4872/#/` it requires a `verdaccio` server running in port `4873`.
-pre:webpack | prepare the field for webpack (it a substask of `build:webui`)
-build:webui | create the static assets for the UI with `webpack`
-build:docker | create a local docker image with `verdaccio`
-build:rpi | create a local docker for raspberry pi image with `verdaccio` **(experimental with no support)**
-
+We have a list of scripts that you will use for different kind of tasks, in the following section
+we describe all possible task based on branches.
 
 #### Master branch (3.x)
 
@@ -51,6 +52,31 @@ pre:ci | specific task for CI, build the UI required for test
 pretest | A shorcut for transpile the code
 test:ci | run test generating coverage
 coverage:publish | publish on `codecov` the coverage (CI task specific, do not use it)
+lint | run the linting for javascript code.
+lint:css | run the linter for `css`
+dev:webui | run a `webpack` server with hot reloading enabled `http://localhost:4872/#/` it requires a `verdaccio` server running in port `4873`.
+pre:webpack | prepare the field for webpack (it a substask of `build:webui`)
+build:webui | create the static assets for the UI with `webpack`
+build:docker | create a local docker image with `verdaccio`
+build:rpi | create a local docker for raspberry pi image with `verdaccio` **(experimental with no support)**
+
+### Branch (2.x) Maintenance Mode
+
+On branch `2.x` the unique part we have to build is the UI which is based on React.js, webpack and CSS Modules.
+
+#### Scripts
+
+script | Description
+--- | --- |
+release | this script is used to generate changelog and raise up the version according the commits messages
+prepublish | it ensures before publish the new ui is being generated
+test | run all the test
+pre:ci | specific task for CI, build the UI required for test
+test:ci | run test generating coverage
+test:only | run only test
+test:coverage | run `nyc` as a wrapper to generate coverage with mocha test
+coverage:html | run `nyc` to generate coverage reports
+coverage:publish | publish on `codecov` the coverage (don't use it)
 lint | run the linting for javascript code.
 lint:css | run the linter for `css`
 dev:webui | run a `webpack` server with hot reloading enabled `http://localhost:4872/#/` it requires a `verdaccio` server running in port `4873`.
