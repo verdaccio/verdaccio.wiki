@@ -9,7 +9,7 @@
 * [Config File](http://www.verdaccio.org/docs/en/configuration.html)
 * [Uplinks](http://www.verdaccio.org/docs/en/uplinks.html)
 * [Authentification](http://www.verdaccio.org/docs/en/authentification.html)
-
+* [Package Access](http://www.verdaccio.org/docs/en/packages.html)
 
 ## Server Set Up
 
