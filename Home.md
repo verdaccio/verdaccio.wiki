@@ -1,6 +1,23 @@
 <p align="center"><img src="https://github.com/verdaccio/verdaccio/raw/master/assets/bitmap/verdaccio%402x.png"></p>
 
-This section [was moved here](https://github.com/verdaccio/verdaccio/tree/master/docs) and soon would be moved to [verdaccio website](http://www.verdaccio.org/)
+# Useful Links
+
+* [Website](http://www.verdaccio.org/)
+* [Chat](https://gitter.im/verdaccio/)
+* [Docker](https://hub.docker.com/u/verdaccio/)
+* [NPM Package](https://www.npmjs.com/package/verdaccio)
+
+# Articles about Verdaccio
+
+* [Testing your npm package before releasing it using Verdaccio + ngrok](https://medium.com/strapi/testing-your-npm-package-before-releasing-it-using-verdaccio-ngrok-28e2832c850a)
+* [An Introduction to Verdaccio](https://medium.com/@jotadeveloper/an-introduction-to-verdaccio-f6c72e865425)
+* [Host your own private NPM repository with Verdaccio](https://medium.com/devopslinks/host-your-own-private-npm-repository-with-verdaccio-e8a3202b97c5)
+* [NPM Registry for your organisation](https://medium.com/@ayusharma.in/npm-registry-for-your-organisation-aeb8ea76144)
+* [Five use cases where a npm private proxy fits in your workflow](https://medium.com/@jotadeveloper/five-use-cases-where-a-npm-private-proxy-fits-in-your-workflow-632a81779c14)
+
+# Videos
+
+[Local npm server](https://www.youtube.com/watch?v=vc2wMwcDKOE)
 
 # Roadmap
 
