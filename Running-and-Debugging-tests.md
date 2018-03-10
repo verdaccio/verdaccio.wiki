@@ -52,6 +52,12 @@ or a unique file eg:
 ```
 More info about functional test, [click here](http://www.verdaccio.org/docs/en/unit-testing.html#using-test-functional)
 
+#### Compile before run a test with `npx jest` 
+
+If you use `yarn run test:func` that handles automatically compiling, but, using `npx jest xxx` [you will need to compile manually](https://github.com/verdaccio/verdaccio/wiki/Build-Source-Code#compile-project) otherwise your changes on app source code won't be visible for your test.
+
+> We don't use `babel-node` test because is not fast enough.
+
 # Web UI Unit Test
 
 Those tests are located on `test/webui` and we use `enzyme` for component rendering. 
