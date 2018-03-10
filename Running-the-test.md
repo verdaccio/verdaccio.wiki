@@ -27,8 +27,10 @@ yarn test:unit
 ```
 or a unique file eg:
 ```
- npx jest test/unit/api.spec.js
+ npx jest test/unit/api.spec.js --runInBand=true --coverage=false
 ```
+> `--runInBand=true --coverage=false` will help to run faster test and easy to debug
+
 # Functional Test
 
 Those tests are located on `./test/functional`. Only one file will trigger all test is `./test/index/fun.js`.
@@ -40,7 +42,7 @@ yarn test:func
 ```
 or a unique file eg:
 ```
- npx jest test/functional/index.func.js
+ npx jest test/functional/index.func.js --runInBand=true --coverage=false
 ```
 More info about functional test, [click here](http://www.verdaccio.org/docs/en/unit-testing.html#using-test-functional)
 
@@ -51,7 +53,7 @@ Those tests are located on `test/webui` and we use `enzyme` for component render
 To run only an UI test you might do
 
 ```
- npx npx jest test/webui/components/header.spec.js
+ npx npx jest test/webui/components/header.spec.js --runInBand=true --coverage=false
 ```
 
 # E2E Test
@@ -126,7 +128,7 @@ Functional test are were explained above, are a set of 3 precompiled *verdaccio*
 
 The process output is hidden by default, otherwise would be too verbose, to enable it you have to use `VERDACCIO_DEBUG=true` as your environment variable. 
 ```
-➜ VERDACCIO_DEBUG=true npx jest test/functional/index.func.js
+➜ VERDACCIO_DEBUG=true npx jest test/functional/index.func.js --runInBand=true --coverage=false
 
  RUNS  test/functional/index.func.js
 Debugger listening on ws://127.0.0.1:55558/199f2ee5-1fbb-489a-afbb-d810db24f346
@@ -158,4 +160,22 @@ Debugger listening on ws://127.0.0.1:55556/507d3283-39cb-42e8-965e-e847cb93017c
  http <-- 201, user: test(127.0.0.1), req: 'PUT /-/user/org.couchdb.user:test/-rev/undefined', bytes: 149/85
  http <-- 201, user: test(127.0.0.1), req: 'PUT /-/user/org.couchdb.user:test/-rev/undefined', bytes: 149/85
 ```
+#### Processes debugging 
 
+There are a few requirements you need to fullfil to be able to debug those processes. By default run on ports `127.0.0.1:55556`, `127.0.0.1:55557` and `127.0.0.1:55558`.
+
+![](https://github.com/juanpicado/dev-notes/raw/master/node-debug-devtool.png)
+
+You must specify network endpoint and the tool will connect then as soon you run the test. 
+
+![](https://github.com/juanpicado/dev-notes/raw/master/node-debug-devtool2.png)
+
+> The very first time you don't have breakpoints, but, after running them once the Developer Tools will remember previous breakpoints and run a second time will stop in the selected place. I recommend first use an IDE to stop the test and give some time DevTools to catch the debug processes.
+
+Each process has a custom name, so, it's easy to match which process you want to inspect.
+
+![](https://github.com/juanpicado/dev-notes/raw/master/verdaccio-processes-debug.png)
+
+If you write `process` in the console, the output will tells you which process are you debugging. 
+
+![](https://github.com/juanpicado/dev-notes/raw/master/verdaccio-debug-devtools.png)
