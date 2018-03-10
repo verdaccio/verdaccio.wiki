@@ -29,7 +29,19 @@ or a unique file eg:
 ```
  npx jest test/unit/api.spec.js
 ```
+# Functional Test
 
+Those tests are located on `./test/functional`. Only one file will trigger all test is `./test/index/fun.js`.
 
+To run only the functional test you might do
+
+```
+yarn test:func
+```
+or a unique file eg:
+```
+ npx jest test/functional/index.func.js
+```
+More info about functional test, [click here](http://www.verdaccio.org/docs/en/unit-testing.html#using-test-functional)
 
 
