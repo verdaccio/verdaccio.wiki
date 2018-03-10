@@ -5,7 +5,13 @@ We use `jest` to run all test, this document aims to explain how the tests are d
 ```
 yarn run test
 ```
-> It will run all test (unit, functional, webui and e2e)
+> It will run all test (unit, functional, webui)
+
+to include `e2e` test you will need to run
+
+```
+yarn run test:all
+```
 
 # Unit Test
 
