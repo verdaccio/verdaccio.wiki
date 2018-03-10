@@ -22,7 +22,9 @@ It will run webpack to build the UI, this step is required if you want to run th
 ```js
 yarn dev:webui
 ```
-It will run `webpack-dev-server` on port `4872` with *React + Hot Reload` enabled. It will require run `verdaccio` on port `4873` either with running `yarn dev:start` or `./bin/verdaccio/`.
+It will run `webpack-dev-server` on port `4872` with *React + Hot Reload* enabled. 
+
+> It will require run `verdaccio` on port `4873` either with running `yarn dev:start` or `./bin/verdaccio/`.
 
 
 ## Scripts
