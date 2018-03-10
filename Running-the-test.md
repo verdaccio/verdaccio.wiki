@@ -48,9 +48,23 @@ More info about functional test, [click here](http://www.verdaccio.org/docs/en/u
 
 Those tests are located on `test/webui` and we use `enzyme` for component rendering. 
 
-To run only the a UI test you might do
+To run only an UI test you might do
 
 ```
  npx npx jest test/webui/components/header.spec.js
 ```
+
+# E2E Test
+
+We use [Google Puppeteer](https://github.com/GoogleChrome/puppeteer) to test whether the UI works correctly with the application. All test remains on `./test/e2e/e2e.spec.js`
+
+```
+yarn test:e2e
+```
+
+
+# Debugging Test
+
+For debugging test you might have to do something different based on what exactly you need to test. 
+
 
