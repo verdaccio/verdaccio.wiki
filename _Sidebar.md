@@ -27,4 +27,6 @@
 * [Docker](http://www.verdaccio.org/docs/en/docker.html)
 * [Kubernetes](http://www.verdaccio.org/docs/en/kubernetes.html)
 
+## Networks
 
+* [Twitter](https://twitter.com/verdaccio_npm)
