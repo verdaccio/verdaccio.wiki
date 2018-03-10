@@ -44,4 +44,13 @@ or a unique file eg:
 ```
 More info about functional test, [click here](http://www.verdaccio.org/docs/en/unit-testing.html#using-test-functional)
 
+# Web UI Unit Test
+
+Those tests are located on `test/webui` and we use `enzyme` for component rendering. 
+
+To run only the a UI test you might do
+
+```
+ npx npx jest test/webui/components/header.spec.js
+```
 
