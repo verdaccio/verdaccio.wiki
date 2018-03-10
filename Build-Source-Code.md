@@ -32,7 +32,7 @@ It will run `webpack-dev-server` on port `4872` with *React + Hot Reload* enable
 We have a list of scripts that you will use for different kind of tasks, in the following section
 we describe all possible task based on branches.
 
-#### Master branch (3.x)
+#### Master branch
 
 The current major version is based on `babel` and `flow`. If you switch from master ensure to run `yarn install` again.
 
