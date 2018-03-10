@@ -62,9 +62,100 @@ We use [Google Puppeteer](https://github.com/GoogleChrome/puppeteer) to test whe
 yarn test:e2e
 ```
 
-
 # Debugging Test
 
 For debugging test you might have to do something different based on what exactly you need to test. 
 
+### Endpoints debug
+If you want to debug any endpoint information you might enable the `express` [debug mode](https://expressjs.com/en/guide/debugging.html).
+
+```
+➜ DEBUG=express:* npx jest test/unit/api.spec.js 
+  express:application set "x-powered-by" to true +0ms
+  express:application set "etag" to 'weak' +2ms
+  express:application set "etag fn" to [Function: generateETag] +0ms
+  express:application set "env" to 'test' +0ms
+  express:application set "query parser" to 'extended' +0ms
+  express:application set "query parser fn" to [Function: parseExtendedQueryString] +0ms
+  express:application set "subdomain offset" to 2 +1ms
+  express:application set "trust proxy" to false +0ms
+  express:application set "trust proxy fn" to [Function: trustNone] +0ms
+  express:application booting in test mode +0ms
+  express:application set "view" to [Function: View] +0ms
+  express:application set "views" to '/Users/jpicado/projects/verdaccio.master.git/views' +1ms
+  express:application set "jsonp callback name" to 'callback' +0ms
+  express:application set "env" to 'test' +0ms
+  express:router use '/' query +0ms
+  express:router:layer new '/' +1ms
+  express:router use '/' expressInit +0ms
+  express:router:layer new '/' +0ms
+```
+
+### Unpliks debug
+
+Uplinks are handled by our library `request` which also offer a way to debug. The debugger will display quite useful information about each request as, headers, method or a URL endpoint.
+
+```
+NODE_DEBUG=request npx jest test/unit/store.spec.js
+  console.error node_modules/request/request.js:137
+    REQUEST { url: 'https://registry.npmjs.org/react',
+      method: 'GET',
+      headers: 
+       { 'If-None-Match': '"5a9a453d-359cd"',
+         Accept: 'application/json;',
+         'Accept-Encoding': 'gzip',
+         'User-Agent': 'npm (verdaccio/3.0.0-beta.2)',
+         Via: '1.1 c4491222e1d3 (Verdaccio)' },
+      encoding: null,
+      gzip: true,
+      timeout: 30000,
+      callback: [Function] }
+
+ PASS  test/unit/store.spec.js
+  StorageTest
+    ✓ should be defined (6ms)
+    ✓ should fetch from uplink react metadata from nmpjs (149ms)
+    ✓ should fails on fetch from uplink metadata from nmpjs (868ms)
+
+```
+### Functional test debug
+
+Functional test are were explained above, are a set of 3 precompiled *verdaccio* running before all test are triggered, however, those processes are also ready to be debugged as follows:
+
+#### Display processes output
+
+The process output is hidden by default, otherwise would be too verbose, to enable it you have to use `VERDACCIO_DEBUG=true` as your environment variable. 
+```
+➜ VERDACCIO_DEBUG=true npx jest test/functional/index.func.js
+
+ RUNS  test/functional/index.func.js
+Debugger listening on ws://127.0.0.1:55558/199f2ee5-1fbb-489a-afbb-d810db24f346
+For help see https://nodejs.org/en/docs/inspector
+Debugger listening on ws://127.0.0.1:55557/cdad5840-4874-4622-9da8-2f17935d5eb4
+For help see https://nodejs.org/en/docs/inspector
+Debugger listening on ws://127.0.0.1:55556/507d3283-39cb-42e8-965e-e847cb93017c
+ RUNS  test/functional/index.func.js
+ warn --- config file  - /Users/user/projects/verdaccio.git/test/functional/store/config-1.yaml
+ warn --- config file  - /Users/user/projects/verdaccio.git/test/functional/store/config-2.yaml
+ warn --- config file  - /Users/user/projects/verdaccio.git/test/functional/store/config-3.yaml
+ warn --- Plugin successfully loaded: auth-memory
+ warn --- Plugin successfully loaded: auth-memory
+ warn --- Plugin successfully loaded: ../fixtures/plugins/middlewares
+ RUNS  test/functional/index.func.js
+ warn --- http address - http://localhost:55552/ - verdaccio/3.0.0-beta.2
+ warn --- http address - http://localhost:55551/ - verdaccio/3.0.0-beta.2
+ warn --- http address - http://localhost:55553/ - verdaccio/3.0.0-beta.2
+ info <-- 127.0.0.1 requested 'GET /-/_debug'
+ info <-- 127.0.0.1 requested 'GET /-/_debug'
+ http <-- 200, user: undefined(127.0.0.1), req: 'GET /-/_debug', bytes: 0/313
+ info <-- 127.0.0.1 requested 'PUT /-/user/org.couchdb.user:test/-rev/undefined'
+ info <-- 127.0.0.1 requested 'GET /-/_debug'
+ http <-- 200, user: undefined(127.0.0.1), req: 'GET /-/_debug', bytes: 0/313
+ http <-- 200, user: undefined(127.0.0.1), req: 'GET /-/_debug', bytes: 0/313
+ info <-- 127.0.0.1 requested 'PUT /-/user/org.couchdb.user:test/-rev/undefined'
+ info <-- 127.0.0.1 requested 'PUT /-/user/org.couchdb.user:test/-rev/undefined'
+ http <-- 201, user: test(127.0.0.1), req: 'PUT /-/user/org.couchdb.user:test/-rev/undefined', bytes: 149/85
+ http <-- 201, user: test(127.0.0.1), req: 'PUT /-/user/org.couchdb.user:test/-rev/undefined', bytes: 149/85
+ http <-- 201, user: test(127.0.0.1), req: 'PUT /-/user/org.couchdb.user:test/-rev/undefined', bytes: 149/85
+```
 
