@@ -2,6 +2,8 @@
 
 We use `jest` to run all test, this document aims to explain how the tests are distributed and debug them whether is necessary.
 
+> If you have clone the repository first time, run `yarn run build:webui` first otherwise test will fail
+
 ```
 yarn run test
 ```
