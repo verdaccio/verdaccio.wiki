@@ -36,7 +36,6 @@
 
 ## Online Verdaccio Registries
 
-* [https://npm.pandell.com/](https://npm.pandell.com/)
 * [https://npm.darwino.com/](https://npm.darwino.com/)
 * [https://npm-registry.instabox.se/](https://npm-registry.instabox.se/)
 
