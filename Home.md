@@ -42,16 +42,9 @@
 
 ## Roadmap
 
-### Master (>3.x)
+### 3.x
 
-Is the current development branch. [Release 3.x](https://github.com/verdaccio/verdaccio/pull/376)
-
-### 3.x Features 
-
-- [X] Improve plugin system [#169](https://github.com/verdaccio/verdaccio/pull/169) @juanpicado
-- [X] Verdaccio is cluster ready [#103](https://github.com/verdaccio/verdaccio/pull/103) @juanpicado 
-
-### Future New Features
+#### Future New Features
 
 - [ ] Improve token auth [#168](https://github.com/verdaccio/verdaccio/pull/168) @Meeeeow  (PR-Welcome)
 - [ ] update indexer and allow search by author, version and keyword [#257](https://github.com/verdaccio/verdaccio/pull/257) (PR-Welcome)
