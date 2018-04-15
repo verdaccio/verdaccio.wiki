@@ -44,18 +44,7 @@
 
 ## Roadmap
 
-### 3.x
-
-#### Future New Features
-
-- [ ] Improve token auth [#168](https://github.com/verdaccio/verdaccio/pull/168) @Meeeeow  (PR-Welcome)
-- [ ] update indexer and allow search by author, version and keyword [#257](https://github.com/verdaccio/verdaccio/pull/257) (PR-Welcome)
-- [ ] Allow users change password via UI [#401](https://github.com/verdaccio/verdaccio/pull/401) (PR-Welcome)
-
-### 2.x
-
-The **master branch** host the current stable version, but is in maintenance mode, all new feature only will be accepted on version 3.x or higher.
-
+See it [here](https://github.com/verdaccio/verdaccio/projects/6)
 
 
 
