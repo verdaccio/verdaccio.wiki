@@ -1,3 +1,5 @@
+> We recommend use `yarn@1.6.x` or higher.
+
 ## Compile project
 
 ```js
