@@ -45,6 +45,7 @@
 * [FrankenJS Angular & Beyond - Enterprise-Architectures for huge Angular Apps by Manfred Steyer](https://youtu.be/dWdJkqhQFXU?t=613)
 * [ngPoland 2017 - Manfred Steyer - Packages for Angular](https://youtu.be/3fMTdm7k_d0?t=662)
 * [Kamil Warpechowski: Jak zapanować nad wspólnym kodem w wielu projektach? [PL] - WarsawJS Meetup #44](https://www.youtube.com/watch?v=JIlQ468xfbU&feature=youtu.be&t=609)
+* [Creating Enterprise Web Applications with Node.js WeAreDevelopers 2018](https://www.youtube.com/watch?v=RWE6aV7p0Wk&feature=youtu.be&t=697)
 
 ## Online Verdaccio Registries
 
