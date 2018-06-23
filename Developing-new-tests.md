@@ -1,6 +1,6 @@
 All tests are split in three folders:
 
- - `test/unit` - Tests that cover functions that transform data in an non-trivial way. These tests simply `require()` a few files and run code in there, so they are very fast.
+ - `test/unit` - Tests that cover functions that transform data, react unit testing and mock some basic http endpoints. 
  - `test/functional` - Tests that launch a 3 verdaccio instances and perform a series of requests to it over http. They are slower than unit tests.
  - `test/e2e` - Tests that launch a two verdaccio instances and User Interface is tested against Google Chrome Puppeteer
 
