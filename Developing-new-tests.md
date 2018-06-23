@@ -1,7 +1,9 @@
 All tests are split in three folders:
 
  - `test/unit` - Tests that cover functions that transform data in an non-trivial way. These tests simply `require()` a few files and run code in there, so they are very fast.
- - `test/functional` - Tests that launch a verdaccio instance and perform a series of requests to it over http. They are slower than unit tests.
+ - `test/functional` - Tests that launch a 3 verdaccio instances and perform a series of requests to it over http. They are slower than unit tests.
+ - `test/e2e` - Tests that launch a two verdaccio instances and User Interface is tested against Google Chrome Puppeteer
+
  - `test/integration` - Tests that launch a verdaccio instance and do requests to it using npm. They are really slow and can hit a real npm registry. **unmaintained test**
 
 Unit and functional tests are executed automatically by running `npm test` from the project's root directory. Integration tests are supposed to be executed manually from time to time.
@@ -9,13 +11,32 @@ Unit and functional tests are executed automatically by running `npm test` from 
 We use `jest` for all test.
 
 
-## The npm Script
+## script
 
 To run the test script you can use either `npm` or `yarn`.
 
+To run unit testing
 ```
 yarn run test
 ```
+
+To run functional testing
+```
+yarn run test:func
+```
+
+To run end to end testing
+```
+yarn run test:e2e
+```
+
+To run all test
+```
+yarn run test:all
+```
+
+
+
 
 That will trigger only two first groups of test, unit and functional.
 
