@@ -3,7 +3,7 @@
 # Useful Links
 
 * [Website](http://www.verdaccio.org/)
-* [Chat](https://gitter.im/verdaccio/)
+* [Chat](http://chat.verdaccio.org/)
 * [Twitter](https://github.com/verdaccio/verdaccio/wiki)
 * [Docker](https://hub.docker.com/u/verdaccio/)
 * [NPM Package](https://www.npmjs.com/package/verdaccio)
