@@ -10,7 +10,7 @@
 * [Translate Verdaccio on Crowdin](https://crowdin.com/project/verdaccio)
 * [Logos](https://github.com/verdaccio/verdaccio/tree/master/assets)
 
-# Cloud Installations
+# Cloud Integrations
 
 * [Cloudron](https://git.cloudron.io/cloudron/verdaccio-app/)
 
