@@ -10,7 +10,13 @@
 * [Translate Verdaccio on Crowdin](https://crowdin.com/project/verdaccio)
 * [Logos](https://github.com/verdaccio/verdaccio/tree/master/assets)
 
-### Articles about Verdaccio
+# Cloud Installations
+
+* [Cloudron](https://git.cloudron.io/cloudron/verdaccio-app/)
+
+# Knowledge base
+
+## Articles
 
 * [Testing your npm package before releasing it using Verdaccio + ngrok](https://medium.com/strapi/testing-your-npm-package-before-releasing-it-using-verdaccio-ngrok-28e2832c850a)
 * [Ways to have your private npm registry — and a final DIY solution](https://medium.com/engenharia-noalvo/ways-to-have-your-private-npm-registry-and-a-final-diy-solution-eed001a88e74)
