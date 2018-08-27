@@ -8,7 +8,7 @@
 * [Docker](https://hub.docker.com/u/verdaccio/)
 * [NPM Package](https://www.npmjs.com/package/verdaccio)
 * [Translate Verdaccio on Crowdin](https://crowdin.com/project/verdaccio)
-* [Logos](https://github.com/verdaccio/verdaccio/tree/master/assets)
+* [Logos](https://verdaccio.org/docs/en/logo)
 
 # Cloud Integrations
 
