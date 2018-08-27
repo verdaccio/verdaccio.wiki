@@ -66,7 +66,7 @@
 
 ## Roadmap
 
-See it [here](https://github.com/verdaccio/verdaccio/projects/6)
+Read all running projects [here](https://github.com/verdaccio/verdaccio/projects)
 
 
 
