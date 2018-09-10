@@ -1,4 +1,4 @@
-> We recommend use `yarn@1.6.x` or higher.
+> We recommend using `yarn@1.6.x` or higher.
 
 ## Compile project
 
@@ -13,7 +13,7 @@ yarn dev:start
 ```
 It will execute the application using `babel-node` without the need to transpile the project.
 
-## Buid UI
+## Build UI
 ```js
 yarn build:webui
 ```
@@ -31,8 +31,8 @@ It will run `webpack-dev-server` on port `4872` with *React + Hot Reload* enable
 
 ## Scripts
 
-We have a list of scripts that you will use for different kind of tasks, in the following section
-we describe all possible task based on branches.
+We have a list of scripts that you will use for different kind of tasks, in the following section.
+We describe all possible task based on branches.
 
 #### Master branch
 
