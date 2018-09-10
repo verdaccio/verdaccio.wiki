@@ -17,7 +17,7 @@ It will execute the application using `babel-node` without the need to transpile
 ```js
 yarn build:webui
 ```
-It will run webpack to build the UI, this step is required if you want to run the application, this generate an output on `./static` that is need it to exist to start the app.
+It will run webpack to build the UI, this step is required if you want to run the application, this generates output in `./static` that is needs to start the app.
 
 ## Run UI as hot reload mode
 
@@ -36,7 +36,7 @@ We describe all possible task based on branches.
 
 #### Master branch
 
-The current major version is based on `babel` and `flow`. If you switch from master ensure to run `yarn install` again.
+The current major version is based on `babel` and `flow`. If you switch from master, be sure to run `yarn install` again.
 
 *Note: Only new scripts in bold*
 
@@ -45,18 +45,18 @@ The current major version is based on `babel` and `flow`. If you switch from mas
 script | Description
 --- | --- |
 **flow** | run flow check
-**dev:start** | run `babel-node` and transpile code on memory
+**dev:start** | run `babel-node` and transpile code in memory
 **code:build** | transpile `verdaccio` with `babel` and  copy transpiled code to `build/`
 release | this script is used to generate changelog and raise up the version according the commits messages
 prepublish | it ensures before publish the new ui is being generated
 test | run all the test `jest`
 test:unit | run the unit test
-test:func | run the funtional test
+test:func | run the functional test
 pre:ci | specific task for CI, build the UI required for test
-pretest | A shorcut for transpile the code
+pretest | A shortcut for transpile the code
 test:ci | run test generating coverage
 coverage:publish | publish on `codecov` the coverage (CI task specific, do not use it)
-lint | run the linting for javascript code.
+lint | run the linting for javascript code
 lint:css | run the linter for `css`
 dev:webui | run a `webpack` server with hot reloading enabled `http://localhost:4872/#/` it requires a `verdaccio` server running in port `4873`.
 pre:webpack | prepare the field for webpack (it a substask of `build:webui`)
@@ -74,7 +74,7 @@ script | Description
 --- | --- |
 release | this script is used to generate changelog and raise up the version according the commits messages
 prepublish | it ensures before publish the new ui is being generated
-test | run all the test
+test | run all the tests
 pre:ci | specific task for CI, build the UI required for test
 test:ci | run test generating coverage
 test:only | run only test
@@ -83,7 +83,7 @@ coverage:html | run `nyc` to generate coverage reports
 coverage:publish | publish on `codecov` the coverage (don't use it)
 lint | run the linting for javascript code.
 lint:css | run the linter for `css`
-dev:webui | run a `webpack` server with hot reloading enabled `http://localhost:4872/#/` it requires a `verdaccio` server running in port `4873`.
+dev:webui | run a `webpack` server with hot reloading enabled `http://localhost:4872/#/` it requires a `verdaccio` server running on port `4873`.
 pre:webpack | prepare the field for webpack (it a substask of `build:webui`)
 build:webui | create the static assets for the UI with `webpack`
 build:docker | create a local docker image with `verdaccio`
