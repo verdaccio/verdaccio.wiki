@@ -1,5 +1,11 @@
 > We recommend using `yarn@1.6.x` or higher.
 
+## Install dependencies
+
+```js
+yarn install
+```
+
 ## Compile project
 
 ```js
