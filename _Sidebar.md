@@ -2,6 +2,7 @@
 
 * [Build Project](https://github.com/verdaccio/verdaccio/wiki/Build-Source-Code)
 * [Running and Debugging tests](https://github.com/verdaccio/verdaccio/wiki/Running-and-Debugging-tests)
+* [Plugin Development](https://github.com/verdaccio/verdaccio/wiki/Plugin-Development)
 
 ## Documentation
 
