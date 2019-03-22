@@ -13,19 +13,13 @@ yarn code:build
 ```
 It will generate a transpiled output on `./build/`, this step is needed it whether you want to run using `./bin/verdaccio`
 
-## Run project
-```js
-yarn dev:start
-```
-It will execute the application using `babel-node` without the need to transpile the project.
-
 ## Build UI
 ```js
 yarn build:webui
 ```
 It will run webpack to build the UI, this step is required if you want to run the application, this generates output in `./static` that is needs to start the app.
 
-## Run UI as hot reload mode
+### Run UI as hot reload mode
 
 ```js
 yarn dev:webui
@@ -34,6 +28,11 @@ It will run `webpack-dev-server` on port `4872` with *React + Hot Reload* enable
 
 > It will require run `verdaccio` on port `4873` either with running `yarn dev:start` or `./bin/verdaccio/`.
 
+## Run project
+```js
+yarn dev:start
+```
+It will execute the application using `babel-node` without the need to transpile the project.
 
 ## Scripts
 
