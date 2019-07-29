@@ -12,7 +12,7 @@
 
 # Cloud Integrations
 
-* [Cloudron](https://git.cloudron.io/cloudron/verdaccio-app/)
+* [Cloudron](https://cloudron.io/button.html?app=org.eggertsson.verdaccio)
 
 # Knowledge base
 
