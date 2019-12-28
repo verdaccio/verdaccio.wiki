@@ -107,7 +107,7 @@ If you want to debug any endpoint information you might enable the `express` [de
   express:router:layer new '/' +0ms
 ```
 
-### Unpliks debug
+### Uplinks debug
 
 Uplinks are handled by our library `request` which also offer a way to debug. The debugger will display quite useful information about each request as, headers, method or a URL endpoint.
 
