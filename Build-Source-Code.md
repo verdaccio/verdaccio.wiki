@@ -1,5 +1,11 @@
-> We recommend using `yarn@1.6.x` or higher.
+> We recommend using or higher:
 
+```
+➜ yarn --version
+1.21.1
+➜ git --version
+git version 2.18.0
+```
 ## Install dependencies
 
 ```js
