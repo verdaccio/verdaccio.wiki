@@ -22,7 +22,7 @@ yarn run test
 
 To run functional testing
 ```
-yarn run test:func
+yarn run test:functional
 ```
 
 To run end to end testing
