@@ -10,7 +10,7 @@
 * [Translate Verdaccio on Crowdin](https://crowdin.com/project/verdaccio)
 * [Logos](https://verdaccio.org/docs/en/logo)
 
-# Cloud Integrations
+# Installation Methods
 
 * [Cloudron](https://cloudron.io/button.html?app=org.eggertsson.verdaccio)
 
