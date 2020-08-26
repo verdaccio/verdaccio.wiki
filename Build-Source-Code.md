@@ -1,6 +1,6 @@
 > This notes are not valid for branch `5.x` a.k.a Verdaccio 5, please refer to the README file.
 
-> We recommend using or higher:
+We recommend using or higher:
 
 ```
 ➜ yarn --version
