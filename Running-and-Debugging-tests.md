@@ -1,3 +1,5 @@
+> This notes are not valid for branch `5.x` a.k.a Verdaccio 5, please refer to the README file.
+
 # Running the test
 
 We use `jest` to run all test, this document aims to explain how the tests are distributed and debug them whether is necessary.
