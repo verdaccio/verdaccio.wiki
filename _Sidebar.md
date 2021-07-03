@@ -1,3 +1,8 @@
+## Getting started
+
+* [Articles](https://verdaccio.org/docs/en/articles)
+* [Best practices](https://verdaccio.org/docs/en/best)
+
 ## Development
 
 * [Build Project](https://github.com/verdaccio/verdaccio/wiki/Build-Source-Code)
@@ -29,6 +34,12 @@
 * [Docker](http://www.verdaccio.org/docs/en/docker.html)
 * [Kubernetes](http://www.verdaccio.org/docs/en/kubernetes.html)
 
-## Networks
+## Contact 
 
-* [Twitter](https://twitter.com/verdaccio_npm)
+* [Website](http://www.verdaccio.org/)
+* [Chat](http://chat.verdaccio.org/)
+* [Twitter](https://github.com/verdaccio/verdaccio/wiki)
+* [Docker](https://hub.docker.com/u/verdaccio/)
+* [NPM Package](https://www.npmjs.com/package/verdaccio)
+* [Translate Verdaccio on Crowdin](https://crowdin.com/project/verdaccio)
+* [Logos](https://verdaccio.org/docs/en/logo)
