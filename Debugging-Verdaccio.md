@@ -1,6 +1,6 @@
 This document aims to help how to debug verdaccio. The faster way is using [Visual Code](https://code.visualstudio.com/). 
 
-In version `5.x` just run
+In version `5.x (branch)` just run
 
 ```
 yarn 
