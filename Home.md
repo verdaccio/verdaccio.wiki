@@ -9,3 +9,6 @@ The `master` branch is intended for the future `6.x`
 
 https://github.com/verdaccio/verdaccio/wiki/Debugging-Verdaccio
 
+## Roadmap
+
+https://github.com/verdaccio/verdaccio/discussions/1690
