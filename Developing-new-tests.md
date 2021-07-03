@@ -1,3 +1,5 @@
+> Only applies to branch `5.x`
+
 All tests are split in three folders:
 
  - `test/unit` - Tests that cover functions that transform data, react unit testing and mock some basic http endpoints. 
