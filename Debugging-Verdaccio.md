@@ -1,5 +1,29 @@
 This document aims to help how to debug verdaccio. The faster way is using [Visual Code](https://code.visualstudio.com/). 
 
+## Debugging in production
+
+### With npm installation
+
+1. Figure out where is installed verdaccio
+```
+which verdaccio
+/home/xxxx/.nvm/versions/node/v14.17.4/bin/verdaccio
+```
+2. Run the inspector with verdaccio
+```
+node --inspect /home/xxxx/.nvm/versions/node/v14.17.4/bin/verdaccio
+```
+3. Attach the debugger, it could be with chrome via `chrome://inspect/#devices` or [Visual Code](https://code.visualstudio.com/Docs/editor/debugging#_launch-versus-attach-configurations).
+
+ 
+
+
+### With Docker
+
+//TBA
+
+## Debugging source code
+
 In version `5.x (branch)` just run
 
 ```
