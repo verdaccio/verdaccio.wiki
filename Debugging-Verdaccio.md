@@ -20,6 +20,8 @@ node --inspect /home/xxxx/.nvm/versions/node/v14.17.4/bin/verdaccio
 
 ### With Docker
 
+> We need to figure out how to debug from a docker instance is running via Node.js inspector, help is welcome here.
+
 //TBA
 
 
