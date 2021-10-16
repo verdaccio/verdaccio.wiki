@@ -22,6 +22,17 @@ node --inspect /home/xxxx/.nvm/versions/node/v14.17.4/bin/verdaccio
 
 //TBA
 
+
+## Debugging with `debug`
+
+Verdaccio uses `debug` to get more verbose detail what's happening on the server.
+
+```
+DEBUG=verdaccio node /home/xxxx/.nvm/versions/node/v14.17.4/bin/verdaccio
+or
+DEBUG=verdaccio verdaccio
+```
+
 ## Debugging source code
 
 In version `5.x (branch)` just run
