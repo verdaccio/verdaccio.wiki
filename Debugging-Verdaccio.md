@@ -15,7 +15,7 @@ node --inspect /home/xxxx/.nvm/versions/node/v14.17.4/bin/verdaccio
 ```
 3. Attach the debugger, it could be with chrome via `chrome://inspect/#devices` or [Visual Code](https://code.visualstudio.com/Docs/editor/debugging#_launch-versus-attach-configurations).
 
- 
+ ![debugging](https://cdn.verdaccio.dev/website/debugging.png)
 
 
 ### With Docker
