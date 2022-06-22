@@ -20,10 +20,28 @@ node --inspect /home/xxxx/.nvm/versions/node/v14.17.4/bin/verdaccio
 
 ### With Docker
 
-> We need to figure out how to debug from a docker instance is running via Node.js inspector, help is welcome here.
+There are two ways to increase the verbose code with a docker image:
 
-//TBA
+- Increasing logger to `trace` or `debug`
+- Add the environment variable `DEBUG=verdaccio*` 
 
+#### With a custom `config.yaml` file
+
+Similar to [this example](https://github.com/verdaccio/verdaccio/tree/master/docker-examples/v5/plugins/docker-local-plugin), create a folder with two files, the `config.yaml` and the `Dockerfile` with this content.
+
+```
+FROM verdaccio/verdaccio:5
+
+ADD docker.yaml /verdaccio/conf/config.yaml
+```
+
+Build the image with `docker build -t verdaccio/verdaccio:local .` and then run it `docker run -it --rm --name verdaccio -p 4873:4873 verdaccio/verdaccio:local` or with debug code.
+
+```
+docker run -it --rm --name verdaccio -e DEBUG='verdaccio*' -p 4873:4873 verdaccio/verdaccio:local
+```
+
+An aditional way if you need to map folders with docker is using `docker-compose.yaml` for instance[this example](https://github.com/verdaccio/verdaccio/blob/master/docker-examples/v5/reverse_proxy/nginx_relative/docker-compose.yml).
 
 ## Debugging with `debug`
 
