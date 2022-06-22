@@ -27,6 +27,8 @@ There are two ways to increase the verbose code with a docker image:
 - Increasing logger to `trace` or [`debug`](https://github.com/verdaccio/verdaccio/wiki/Debugging-Verdaccio#debugging-with-debug)
 - Add the environment variable `DEBUG=verdaccio*` 
 
+> If you want to debug your own plugins, see the [following docker examples](https://github.com/verdaccio/verdaccio/tree/master/docker-examples/v5/plugins).
+
 #### With a custom `config.yaml` file
 
 Similar to [this example](https://github.com/verdaccio/verdaccio/tree/master/docker-examples/v5/plugins/docker-local-plugin), create a folder with two files, the `config.yaml` and the `Dockerfile` with this content.
