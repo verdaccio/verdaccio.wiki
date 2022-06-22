@@ -24,7 +24,7 @@ node --inspect /home/xxxx/.nvm/versions/node/v14.17.4/bin/verdaccio
 
 There are two ways to increase the verbose code with a docker image:
 
-- Increasing logger to `trace` or [`debug`](https://github.com/verdaccio/verdaccio/wiki/Debugging-Verdaccio/_edit#debugging-with-debug)
+- Increasing logger to `trace` or [`debug`](https://github.com/verdaccio/verdaccio/wiki/Debugging-Verdaccio#debugging-with-debug)
 - Add the environment variable `DEBUG=verdaccio*` 
 
 #### With a custom `config.yaml` file
