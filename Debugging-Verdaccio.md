@@ -78,9 +78,11 @@ pnpm build
 pnpm debug
 ```
 
-both options uses behind the hoods uses `babel-node` `--inspect`, the next step is attach the debugger, we have two options:
+both options uses behind the hoods uses `babel-node` `--inspect`, the next step is attach the debugger.
 
-## Visual Code 
+## Debugging tooling
+
+### Visual Code 
 
 We have a ready configuration just to play and debug within the folder `.vscode`. The configurations are the following:
 
@@ -103,7 +105,7 @@ and then run it and the debugger will connect, it is ready to debug.
 ![Visual Code Debugging](https://user-images.githubusercontent.com/558752/52713803-93a35480-2f98-11e9-975c-5471d7bee9a6.png)
 
 
-## Chrome Dev Tools
+### Chrome Dev Tools
 
 If you want to use Chrome Dev Tool instead, that's also possible, run the following code in your terminal (UNIX).
 
