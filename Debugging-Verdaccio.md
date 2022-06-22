@@ -4,16 +4,18 @@ This document aims to help how to debug verdaccio. The faster way is using [Visu
 
 ### With npm installation
 
-1. Figure out where is installed verdaccio
+1. Install globally verdaccio. `npm install -g verdaccio@latest`
+
+2. Figure out where is installed verdaccio
 ```
 which verdaccio
 /home/xxxx/.nvm/versions/node/v14.17.4/bin/verdaccio
 ```
-2. Run the inspector with verdaccio
+3. Run the inspector with verdaccio
 ```
 node --inspect /home/xxxx/.nvm/versions/node/v14.17.4/bin/verdaccio
 ```
-3. Attach the debugger, it could be with chrome via `chrome://inspect/#devices` or [Visual Code](https://code.visualstudio.com/Docs/editor/debugging#_launch-versus-attach-configurations).
+4. Attach the debugger, it could be with chrome via `chrome://inspect/#devices` or [Visual Code](https://code.visualstudio.com/Docs/editor/debugging#_launch-versus-attach-configurations).
 
  ![debugging](https://cdn.verdaccio.dev/website/debugging.png)
 
@@ -22,7 +24,7 @@ node --inspect /home/xxxx/.nvm/versions/node/v14.17.4/bin/verdaccio
 
 There are two ways to increase the verbose code with a docker image:
 
-- Increasing logger to `trace` or `debug`
+- Increasing logger to `trace` or [`debug`](https://github.com/verdaccio/verdaccio/wiki/Debugging-Verdaccio/_edit#debugging-with-debug)
 - Add the environment variable `DEBUG=verdaccio*` 
 
 #### With a custom `config.yaml` file
