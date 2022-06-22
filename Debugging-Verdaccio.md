@@ -44,6 +44,13 @@ Build the image with `docker build -t verdaccio/verdaccio:local .` and then run 
 ```
 docker run -it --rm --name verdaccio -e DEBUG='verdaccio*' -p 4873:4873 verdaccio/verdaccio:local
 ```
+or also could be added directly within the `Dockerfile`.
+
+```
+FROM verdaccio/verdaccio:5
+ENV DEBUG=verdaccio*
+ADD docker.yaml /verdaccio/conf/config.yaml
+```
 
 An aditional way if you need to map folders with docker is using `docker-compose.yaml` for instance[this example](https://github.com/verdaccio/verdaccio/blob/master/docker-examples/v5/reverse_proxy/nginx_relative/docker-compose.yml).
 
