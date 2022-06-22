@@ -66,7 +66,7 @@ In version `5.x (branch)` just run
 - Run debugger
   - `yarn start` (with babel-node)
   - `DEBUG=verdaccio* yarn start:debug` (with @babel/register)
-```
+
 
 In version `6.x` (master branch`):
 
