@@ -50,18 +50,20 @@ An aditional way if you need to map folders with docker is using `docker-compose
 Verdaccio uses `debug` to get more verbose detail what's happening on the server.
 
 ```
-DEBUG=verdaccio node /home/xxxx/.nvm/versions/node/v14.17.4/bin/verdaccio
+DEBUG=verdaccio* node /home/xxxx/.nvm/versions/node/v14.17.4/bin/verdaccio
 or
-DEBUG=verdaccio verdaccio
+DEBUG=verdaccio* verdaccio
 ```
 
 ## Debugging source code
 
 In version `5.x (branch)` just run
 
-```
-yarn 
-yarn start
+
+- `yarn install` (not neeed it but just in case)
+- Run debugger
+  - `yarn start` (with babel-node)
+  - `DEBUG=verdaccio* yarn start:debug` (with @babel/register)
 ```
 
 In version `6.x` (master branch`):
