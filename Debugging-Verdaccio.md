@@ -89,6 +89,17 @@ pnpm debug
 
 both options uses behind the hoods uses `babel-node` `--inspect`, the next step is attach the debugger.
 
+## Debuging a unit test
+
+Let's imagine you want to debug `packages/store/test/storage.spec.ts`.
+
+1. Go to the target pagage.
+2. Run `node --inspect-brk  ../../node_modules/jest/bin/jest.js packages/store/test/storage.spec.ts`
+3. Launch on vcode the debug `Attach` to capture the debug session
+4. Set some breakpoints in the code
+
+That should be enough to debug an unit test.
+
 ## Debugging tooling
 
 ### Visual Code 
