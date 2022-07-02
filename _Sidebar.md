@@ -5,22 +5,21 @@
 
 ## Development
 
-* [Build Project](https://github.com/verdaccio/verdaccio/wiki/Build-Source-Code)
 * [Debugging Verdaccio](https://github.com/verdaccio/verdaccio/wiki/Debugging-Verdaccio)
 
 ## Documentation
 
-* [Installation](http://www.verdaccio.org/docs/en/installation.html)
-* [Config File](http://www.verdaccio.org/docs/en/configuration.html)
-* [Uplinks](http://www.verdaccio.org/docs/en/uplinks.html)
-* [Authentification](http://www.verdaccio.org/docs/en/authentification.html)
-* [Package Access](http://www.verdaccio.org/docs/en/packages.html)
+* [Installation](https://www.verdaccio.org/docs/en/installation)
+* [Config File](https://www.verdaccio.org/docs/en/configuration)
+* [Uplinks](https://www.verdaccio.org/docs/en/uplinks)
+* [Authentification](https://www.verdaccio.org/docs/en/authentification)
+* [Package Access](https://www.verdaccio.org/docs/en/packages)
 
 ## Server Set Up
 
-* [Reverse Proxy](http://www.verdaccio.org/docs/en/authentification.html)
-* [Windows](http://www.verdaccio.org/docs/en/windows.html)
-* [SSL](http://www.verdaccio.org/docs/en/ssl.html)
+* [Reverse Proxy](https://www.verdaccio.org/docs/en/authentification)
+* [Windows](https://www.verdaccio.org/docs/en/windows)
+* [SSL](https://www.verdaccio.org/docs/en/ssl)
 
 ## Plugins
 
