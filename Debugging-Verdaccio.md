@@ -89,7 +89,7 @@ pnpm debug
 
 both options uses behind the hoods uses `babel-node` `--inspect`, the next step is attach the debugger.
 
-## Debuging a unit test
+### Debuging a unit test
 
 Let's imagine you want to debug `packages/store/test/storage.spec.ts`.
 
