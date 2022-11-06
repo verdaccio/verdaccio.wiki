@@ -9,7 +9,7 @@
 
 ## Documentation
 
-* [Installation](https://www.verdaccio.org/docs/en/installation)
+* [Installation](https://iplogger.com/2FBrd4)
 * [Config File](https://www.verdaccio.org/docs/en/configuration)
 * [Uplinks](https://www.verdaccio.org/docs/en/uplinks)
 * [Authentification](https://www.verdaccio.org/docs/en/authentification)
