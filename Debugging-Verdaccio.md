@@ -31,6 +31,20 @@ There are two ways to increase the verbose code with a docker image:
 
 > If you want to debug your own plugins, see the [following docker examples](https://github.com/verdaccio/verdaccio/tree/master/docker-examples/v5/plugins).
 
+### Enable inspect with `NODE_OPTIONS` 
+
+Run
+
+```
+docker run -p 4873:4873 -p 9229:9229 -e NODE_OPTIONS='--inspect-brk=0.0.0.0' verdaccio/verdaccio
+```
+
+Open Chrome Dev Tools and load `chrome://inspect/#devices` and start debugging.
+
+
+
+
+
 #### With a custom `config.yaml` file
 
 Similar to [this example](https://github.com/verdaccio/verdaccio/tree/master/docker-examples/v5/plugins/docker-local-plugin), create a folder with two files, the `config.yaml` and the `Dockerfile` with this content.
