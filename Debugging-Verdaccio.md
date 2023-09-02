@@ -31,7 +31,7 @@ There are two ways to increase the verbose code with a docker image:
 
 > If you want to debug your own plugins, see the [following docker examples](https://github.com/verdaccio/verdaccio/tree/master/docker-examples/v5/plugins).
 
-### Enable inspect with `NODE_OPTIONS` 
+#### Enable inspect with `NODE_OPTIONS` 
 
 Run
 
