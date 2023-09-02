@@ -19,4 +19,4 @@
 
 * [Website](https://www.verdaccio.org/)
 * [Discord](https://t.co/kTONQSRRZj)
-* [Translate Verdaccio on Crowdin](https://crowdin.com/project/verdaccio)
+* [Translate](https://crowdin.com/project/verdaccio)
