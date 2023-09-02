@@ -17,6 +17,11 @@ which verdaccio
 ```
 node --inspect /home/xxxx/.nvm/versions/node/v14.17.4/bin/verdaccio
 ```
+
+If you don't know where verdaccio is located, in UNIX use `witch`, for example `node --inspect $(which verdaccio)`
+
+If the error is happening on start up, use `--inspect-brk` instead to stop in the first line of execution.
+
 4. Attach the debugger, it could be with chrome via `chrome://inspect/#devices` or [Visual Code](https://code.visualstudio.com/Docs/editor/debugging#_launch-versus-attach-configurations).
 
  ![debugging](https://cdn.verdaccio.dev/website/debugging.png)
