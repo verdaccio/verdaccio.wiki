@@ -1,6 +1,7 @@
 This guidelines are meant to help you to debug verdaccio, you can debug a production version (installed from npm or docker) or the source code available on this repository. Feel free to amend changes on this document via issues or discussions.
 
-> Be aware of the two branches for development, the `5.x` stands for the version 5 and stable, the master branch stands for the `6.x` next version which is released as alpha and not ready for production. 
+> Be aware of the two branches for development, the `6.x` stands for the version 6 and stable, the master branch stands for the `8.x` next version which is released as alpha and not ready for production. 
+> 7.x not in development, but should be same as 6.x guiltiness
 
 ## Debugging in production
 
